@@ -1,4 +1,4 @@
-# 🛒 RytekShop – Banco de dados
+# 🛒 RytekShop – Banco de dados SQL
 
 ## 👥 Equipe
 - AUGUSTO OLIVEIRA CODO DE SOUSA – 562080  
